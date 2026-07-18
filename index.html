@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Python для аналитика — конспект обучения</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='14' font-size='14'>&#128013;</text></svg>">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="layout">
+
+  <aside class="sidebar">
+    <a class="brand" href="index.html">
+      <span class="brand-dot"></span>
+      <span class="brand-name">Python для&nbsp;аналитика</span>
+    </a>
+    <div class="nav-group">Начало</div>
+    <a href="index.html" class="active">Главная</a>
+    <div class="nav-group">Модули</div>
+    <span class="nav-todo">0 · Зачем это нужно</span>
+    <span class="nav-todo">1 · Переменные и типы</span>
+    <span class="nav-todo">2 · Строки</span>
+    <span class="nav-todo">3 · Условия</span>
+    <span class="nav-todo">4 · Списки и циклы</span>
+    <span class="nav-todo">5 · Словари</span>
+    <span class="nav-todo">6 · Функции</span>
+    <span class="nav-todo">7 · Файлы и CSV</span>
+    <span class="nav-todo">8 · Ошибки</span>
+    <span class="nav-todo">9 · Библиотеки</span>
+    <span class="nav-todo">10 · pandas</span>
+    <span class="nav-todo">11 · Python + SQL</span>
+    <span class="nav-todo">12 · API</span>
+    <span class="nav-todo">13 · Мини-проект</span>
+    <div class="side-foot">Живой конспект — обновляется по мере обучения.</div>
+  </aside>
+
+  <main class="content">
+    <section class="hero">
+      <span class="kicker">Обучение с нуля · для системного аналитика</span>
+      <h1>Python для аналитика</h1>
+      <p class="subtitle">Вторая рабочая тетрадь — после конспекта по системному анализу. Тот же принцип: медленно, до понимания, без гонки за сертификатом. Python здесь не самоцель, а инструмент — читать выгрузки, дёргать API, проверять данные, не делать руками то, что делает машина.</p>
+      <div class="progress-line"><span style="width:0%"></span></div>
+      <p class="subtitle" style="margin-top:8px;font-size:14px">Пройдено 0 из 14 модулей · путь начинается</p>
+    </section>
+
+    <div class="paper" style="margin-top:24px">
+      <p><strong>Живая рабочая тетрадь.</strong> Пишу по ходу обучения, своими словами,
+      после того как разобрал на практике. Все термины расшифрованы в тексте — гуглить не нужно.
+      Примеры не абстрактные: клиенты, заявки, выгрузки, отчёты — то, с чем аналитик работает.</p>
+
+      <div class="box note">
+        <span class="box-title">🐍 Почему именно так</span>
+        Программа ведёт не в веб-разработку, а в работу с данными. Порядок жёсткий:
+        каждый модуль опирается на предыдущий. Без списков и циклов <code>pandas</code>
+        превращается в набор заклинаний, которые копируешь и не понимаешь — а смысл
+        затевался ровно обратный.
+      </div>
+
+      <h2 style="margin-top:8px">Программа</h2>
+
+      <div class="toc-item todo">
+        <div class="toc-num">МОДУЛЬ 0</div>
+        <div class="toc-title">Зачем аналитику Python</div>
+        <div class="toc-desc">Что он умеет такого, чего не умеют SQL и Excel. Где проходит граница между ними.</div>
+        <span class="status">в работе</span>
+      </div>
+
+      <div class="toc-item todo">
+        <div class="toc-num">МОДУЛЬ 1</div>
+        <div class="toc-title">Переменные и типы</div>
+        <div class="toc-desc">Числа и текст, <code>print()</code>, ввод данных. Первый запущенный скрипт.</div>
+        <span class="status">впереди</span>
+      </div>
+
+      <div class="toc-item todo">
+        <div class="toc-num">МОДУЛЬ 2</div>
+        <div class="toc-title">Строки</div>
+        <div class="toc-desc">Собрать текст из кусков, привести к нужному виду, f-строки.</div>
+        <span class="status">впереди</span>
+      </div>
+
+      <div class="toc-item todo">
+        <div class="toc-num">МОДУЛЬ 3</div>
+        <div class="toc-title">Условия</div>
+        <div class="toc-desc"><code>if / elif / else</code> — развилки. Прямая параллель с <code>WHERE</code> в SQL.</div>
+        <span class="status">впереди</span>
+      </div>
+
+      <div class="toc-item todo">
+        <div class="toc-num">МОДУЛЬ 4</div>
+        <div class="toc-title">Списки и циклы</div>
+        <div class="toc-desc">Перебрать много строк по очереди. Список — это почти результат SQL-запроса.</div>
+        <span class="status">впереди</span>
+      </div>
+
+      <div class="toc-item todo">
+        <div class="toc-num">МОДУЛЬ 5</div>
+        <div class="toc-title">Словари</div>
+        <div class="toc-desc">Ключ → значение. Одна строка таблицы, записанная по-питоновски.</div>
+        <span class="status">впереди</span>
+      </div>
+
+      <div class="toc-item todo">
+        <div class="toc-num">МОДУЛЬ 6</div>
+        <div class="toc-title">Функции</div>
+        <div class="toc-desc"><code>def</code>, аргументы, <code>return</code> — и зачем вообще дробить код на части.</div>
+        <span class="status">впереди</span>
+      </div>
+
+      <div class="toc-item todo">
+        <div class="toc-num">МОДУЛЬ 7</div>
+        <div class="toc-title">Файлы и CSV</div>
+        <div class="toc-desc">Прочитать выгрузку, записать результат. Первая настоящая рабочая задача.</div>
+        <span class="status">впереди</span>
+      </div>
+
+      <div class="toc-item todo">
+        <div class="toc-num">МОДУЛЬ 8</div>
+        <div class="toc-title">Ошибки</div>
+        <div class="toc-desc">Читать traceback без паники, <code>try/except</code>. Навык тут важнее синтаксиса.</div>
+        <span class="status">впереди</span>
+      </div>
+
+      <div class="toc-item todo">
+        <div class="toc-num">МОДУЛЬ 9</div>
+        <div class="toc-title">Модули и библиотеки</div>
+        <div class="toc-desc"><code>import</code>, <code>pip</code>, виртуальное окружение — чужой код в своём проекте.</div>
+        <span class="status">впереди</span>
+      </div>
+
+      <div class="toc-item todo">
+        <div class="toc-num">МОДУЛЬ 10</div>
+        <div class="toc-title">pandas: таблицы в Python</div>
+        <div class="toc-desc">DataFrame, фильтры, группировки — объясняются через SQL, который уже знаком.</div>
+        <span class="status">впереди</span>
+      </div>
+
+      <div class="toc-item todo">
+        <div class="toc-num">МОДУЛЬ 11</div>
+        <div class="toc-title">Python + SQL</div>
+        <div class="toc-desc">Подключиться к базе из конспекта по анализу, запрос → таблица → обработка.</div>
+        <span class="status">впереди</span>
+      </div>
+
+      <div class="toc-item todo">
+        <div class="toc-num">МОДУЛЬ 12</div>
+        <div class="toc-title">API и requests</div>
+        <div class="toc-desc">GET-запрос, JSON, разбор ответа. То, что аналитик описывает в ТЗ — теперь руками.</div>
+        <span class="status">впереди</span>
+      </div>
+
+      <div class="toc-item todo">
+        <div class="toc-num">МОДУЛЬ 13</div>
+        <div class="toc-title">Мини-проект</div>
+        <div class="toc-desc">Собрать всё вместе: выгрузка → обработка → готовый отчёт.</div>
+        <span class="status">впереди</span>
+      </div>
+
+      <p style="color:var(--ink-soft);font-size:14px;margin-top:24px">
+        Конспекты появляются по мере прохождения — не раньше, чем тема разобрана на практике.
+        Пустые страницы вперёд не пишутся: это тетрадь, а не учебник.
+      </p>
+
+      <p style="color:var(--ink-soft);font-size:14px">
+        Первая тетрадь — <a href="https://dmtrvrnv.github.io/systems-analyst-handbook/">Путь в системные аналитики</a>.
+      </p>
+    </div>
+  </main>
+
+</div>
+</body>
+</html>
